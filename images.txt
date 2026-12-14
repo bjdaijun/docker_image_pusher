@@ -1,4 +1,6 @@
-vllm/vllm-openai:qwen4
+ghcr.io/wg-easy/wg-easy:15
+
+# vllm/vllm-openai:qwen4
 
 # registry.cn-zhangjiakou.aliyuncs.com/cgspublic/ubuntu:22.04
 # registry.cn-zhangjiakou.aliyuncs.com/cgspublic/linux_arm64_ubuntu:22.04
